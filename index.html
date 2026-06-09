@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EstudaPronto - Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>orgnz.ai 🚀</h1>
+            <p>Nunca mais esqueça seus trabalhos e arrase nas provas!</p>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <h2>Nova Tarefa / Estudo</h2>
+                <form id="task-form">
+                    <div class="input-group">
+                        <label for="task-title">Tema do Trabalho ou Prova:</label>
+                        <input type="text" id="task-title" placeholder="Ex: Mitose, Revolução Francesa..." required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="task-date">Data de Entrega / Prova:</label>
+                        <input type="date" id="task-date" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="task-type">Tipo:</label>
+                        <select id="task-type">
+                            <option value="trabalho">Trabalho / Lição</option>
+                            <option value="prova">Estudar para Prova</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Adicionar à Lista</button>
+                </form>
+            </section>
+
+            <section class="list-section">
+                <h2>Minhas Tarefas</h2>
+                <div id="tasks-container">
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
